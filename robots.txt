@@ -1,0 +1,99 @@
+# SKYFALL CONVERGENCE
+# Encouraged crawlers from searchengines.json. Same HTML for bots and users.
+# Source engines: Google, Bing/Microsoft, DuckDuckGo, Baidu, Yandex, Apple, Facebook/Meta, Twitter/X, LinkedIn, Pinterest, Other Notable Bots
+
+User-agent: AhrefsBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: DotBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: DuckDuckGo-Favicons-Bot
+Allow: /
+
+User-agent: Facebot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: MJ12bot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Pinterest
+Allow: /
+
+User-agent: SemrushBot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: YandexImages
+Allow: /
+
+User-agent: YandexMobileBot
+Allow: /
+
+User-agent: YandexVideo
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+User-agent: msnbot-media
+Allow: /
+
+# Everyone else
+User-agent: *
+Allow: /
+
+Sitemap: https://skyfallconvergence.com/sitemap.xml
